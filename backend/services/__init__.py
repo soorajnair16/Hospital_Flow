@@ -1,0 +1,2 @@
+"""Hospital infrastructure monitoring services."""
+

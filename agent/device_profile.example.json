@@ -1,0 +1,24 @@
+{
+  "agent_id": "gateway-radiology-01",
+  "asset_id": "it-rad-console-02",
+  "firmware_version": "2025.4",
+  "patch_status": "pending reboot",
+  "metadata": {
+    "name": "CT Console 02",
+    "category": "it",
+    "device_type": "Radiology Workstation",
+    "manufacturer": "Siemens",
+    "model": "syngo.via",
+    "ip_address": "10.30.10.21",
+    "mac_address": "00:1B:D3:8C:10:21",
+    "vlan": "VLAN-RAD-50",
+    "building": "Radiology Annex",
+    "floor": "Floor 2",
+    "zone": "Radiology",
+    "room": "CT-CTRL-2",
+    "x": 41,
+    "y": 18,
+    "tags": ["radiology", "edge-agent"]
+  }
+}
+

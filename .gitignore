@@ -1,0 +1,17 @@
+.next/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+dist/
+build/
+.idea/
+.vscode/
+.npm-cache/
+.uv-cache/
+runtime-logs/
+coverage/
+*.log
+
